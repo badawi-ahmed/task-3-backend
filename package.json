@@ -1,0 +1,19 @@
+{
+  "name": "task-3-backend",
+  "version": "1.0.0",
+  "description": "Weather App - Node.js + Express + HBS",
+  "main": "src/app.js",
+"scripts": {
+    "start": "node --env-file=.env src/app.js",
+    "dev": "nodemon --env-file=.env src/app.js -e js,hbs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "hbs": "^4.2.0",
+    "request": "^2.88.2"
+  }
+}
